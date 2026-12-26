@@ -1,0 +1,13 @@
+$ curl -i -H "x-correlation-id: exam-FA23-BCS-130-down" http://localhost:3201/api/health    (nothing running at API_BASE_URL)
+
+HTTP/1.1 503 Service Unavailable
+x-correlation-id: exam-FA23-BCS-130-down
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Sat, 26 Dec 2026 05:59:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"status":"unavailable","uptime":5,"timestamp":"2026-12-26T05:59:26.694Z","dependencies":{"api":{"status":"down","latencyMs":49}}}

@@ -4,6 +4,7 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/public-sans";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
+import { Providers } from "@/components/Providers";
 import { APP_NAME } from "@/lib/site";
 import "./globals.css";
 
@@ -18,9 +19,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body className="flex min-h-dvh flex-col">
-        <Navbar />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:py-10">{children}</main>
-        <Footer />
+        <Providers>
+          <Navbar />
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:py-10">{children}</main>
+          <Footer />
+        </Providers>
       </body>
     </html>
   );

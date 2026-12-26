@@ -1,12 +1,16 @@
 {
-  "name": "web",
-  "version": "0.1.0",
+  "name": "campus-lab-loans-web",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "jest --verbose && playwright test",
+    "test:unit": "jest",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^6.0.0",
