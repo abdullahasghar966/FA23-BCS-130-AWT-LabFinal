@@ -6,6 +6,8 @@ CSC337 Advanced Web Technologies, Lab Final Term.
 Students browse lab equipment and request loans. Staff move each loan forward. Asking for more
 units than are left returns **409 Not enough units left**.
 
+**Live API health check:** <https://fa23-bcs-130-api.vercel.app/api/v1/health>
+
 | Folder | What it is |
 |---|---|
 | `backend/` | REST API: Express and PostgreSQL |
