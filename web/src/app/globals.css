@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans Variable", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+
+  --color-page: #f3f6f8;
+  --color-card: #ffffff;
+  --color-line: #d5dee5;
+  --color-ink: #12263a;
+  --color-muted: #51667a;
+  --color-brand: #0b5c7a;
+  --color-brand-dark: #084459;
+  --color-brand-soft: #e0eff5;
+  --color-ok: #17704a;
+  --color-ok-soft: #e0f3e9;
+  --color-warn: #8a5200;
+  --color-warn-soft: #fdf0d9;
+  --color-bad: #b3261e;
+  --color-bad-soft: #fdeceb;
+}
+
+@layer base {
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-bold text-balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+}
+
+@layer components {
+  .btn,
+  .btn-primary,
+  .btn-secondary {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg px-4 py-2 font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply bg-brand text-white hover:bg-brand-dark;
+  }
+  .btn-secondary {
+    @apply border border-line bg-card text-ink hover:bg-brand-soft;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-card;
+  }
+  .field {
+    @apply min-h-11 w-full rounded-lg border border-line bg-card px-3 py-2 text-ink placeholder:text-muted;
+  }
+  .alert-error {
+    @apply rounded-lg border border-bad/30 bg-bad-soft p-3 text-bad;
+  }
+}
